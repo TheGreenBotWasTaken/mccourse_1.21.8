@@ -1,0 +1,13 @@
+// 1.21.8	-999999999-01-01T00:00:00	mccourse/Mccourse Recipe Provider
+fad6df70c3e52567bb486e67c6701f4c04d5242e data/mccourse/advancement/recipes/tools/diamond_hammer.json
+d1078ec974ab7155de19f84e56b2cf7d818b32b4 data/mccourse/advancement/recipes/tools/golden_hammer.json
+599f9c7b59aee201bb7ca06c8aad40b3d19e89b2 data/mccourse/advancement/recipes/tools/iron_hammer.json
+2401f5a4aecaf83cba12a8abaa7dc85453c90843 data/mccourse/advancement/recipes/tools/netherite_hammer_smithing.json
+43d387806709bb9b1192c7bd9797114088d32e92 data/mccourse/advancement/recipes/tools/stone_hammer.json
+620f2aa6a301f3772fb795f32c44a8a6e15ad60c data/mccourse/advancement/recipes/tools/wooden_hammer.json
+4496a76527c2440b5a066b49ad29b1fc824ce239 data/mccourse/recipe/diamond_hammer.json
+128872d1679dfc9387c737ea5726b5cabc556d6b data/mccourse/recipe/golden_hammer.json
+5d86af52b03f09bcf11345d953cf8690ae265532 data/mccourse/recipe/iron_hammer.json
+9c05f7a9dd228b11ffb841308e4bfe90d42aa502 data/mccourse/recipe/netherite_hammer_smithing.json
+6ac822eabebd3de95cac058a9fdf33b543b683c4 data/mccourse/recipe/stone_hammer.json
+dd2bc70625b8aac7015f5bc82e1878a4032ea090 data/mccourse/recipe/wooden_hammer.json

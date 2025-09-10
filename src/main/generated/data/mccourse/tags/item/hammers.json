@@ -1,0 +1,10 @@
+{
+  "values": [
+    "mccourse:wooden_hammer",
+    "mccourse:stone_hammer",
+    "mccourse:iron_hammer",
+    "mccourse:golden_hammer",
+    "mccourse:diamond_hammer",
+    "mccourse:netherite_hammer"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "hammers",
+  "key": {
+    "m": "minecraft:diamond",
+    "w": "minecraft:stick"
+  },
+  "pattern": [
+    "mmm",
+    "mmm",
+    " w "
+  ],
+  "result": {
+    "count": 1,
+    "id": "mccourse:diamond_hammer"
+  }
+}

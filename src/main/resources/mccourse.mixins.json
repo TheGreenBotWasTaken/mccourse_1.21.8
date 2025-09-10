@@ -1,0 +1,21 @@
+{
+	"required": true,
+	"package": "net.greenbot.mixin",
+	"compatibilityLevel": "JAVA_21",
+	"mixins": [
+
+		"ExampleMixin"
+
+	],
+	"client": [
+		"client.ClientPlayNetworkHandlerMixin",
+		"client.WorldRendererMixin",
+		"WorldRendererAccessors"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}
